@@ -4,7 +4,7 @@
 import type { Session, User } from '@archie/js-sdk';
 import { COORDINATOR_ROLE_ID } from './group-store';
 
-export interface DemoRole {
+interface DemoRole {
   readonly id: string;
   readonly label: string;
   readonly blurb: string;
