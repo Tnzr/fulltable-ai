@@ -154,7 +154,7 @@ export function loadAssumptions(): Assumptions {
 export function saveAssumptions(a: Assumptions): void { window.localStorage.setItem(AKEY, JSON.stringify(a)); }
 export const newId = uid;
 
-export interface MonthRow { month: string; revenue: number; incremental: number; guests: number }
+interface MonthRow { month: string; revenue: number; incremental: number; guests: number }
 export interface Economics {
   windowDays: number; bookings: number; guests: number; revenue: number; incrementalRevenue: number; contribution: number;
   fullTableCost: number; netGain: number; roi: number; avgParty: number; avgCheck: number; slowShare: number;
