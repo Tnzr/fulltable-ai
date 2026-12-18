@@ -202,7 +202,7 @@ export function setMyRestaurant(name: string): void {
   window.localStorage.setItem(RESTAURANT_KEY, name);
 }
 
-export interface ThemedNight { day: Weekday; theme: string; groups: number; guestsMonth: number; special: string; ageBand: string; avgBudget: number }
+interface ThemedNight { day: Weekday; theme: string; groups: number; guestsMonth: number; special: string; ageBand: string; avgBudget: number }
 
 const SPECIALS: Record<string, string> = {
   Networking: 'After-work networking table: shared plates + one drink, fixed price per head',
